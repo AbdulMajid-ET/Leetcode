@@ -4,14 +4,14 @@ class Solution(object):
         if not strs:
             return ""
 
-        result = ""
+        prefix = strs[0]
 
-        for i in range(len(strs[0])):
-            for word in strs:
+        for word in strs[1:]:
 
-                if i >= len(word) or word[i] != strs[0][i]:# Check if the current word is too short or not match
-                    return result
+            while not word.startswith(prefix):
+                prefix = prefix[:-1]
 
-            result += strs[0][i]
+                if prefix == "":
+                    return ""
 
-        return result
+        return prefix
