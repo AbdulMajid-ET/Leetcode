@@ -24,3 +24,6 @@ class Solution(object):
             dict2[word] = char
 
         return True
+
+
+        
