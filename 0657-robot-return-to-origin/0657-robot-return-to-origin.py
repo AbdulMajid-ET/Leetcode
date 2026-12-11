@@ -16,3 +16,5 @@ class Solution(object):
                 vertical -= 1
 
         return horizontal == 0 and vertical == 0
+
+        
