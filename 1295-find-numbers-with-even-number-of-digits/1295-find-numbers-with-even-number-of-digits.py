@@ -1,3 +1,5 @@
+
+
 class Solution(object):
     def findNumbers(self, nums):
         count = 0
@@ -9,3 +11,5 @@ class Solution(object):
                 count += 1
 
         return count
+
+
