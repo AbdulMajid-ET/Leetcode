@@ -11,3 +11,5 @@ class Solution(object):
         for n, count in freq.items():
             if count == 1:
                 return n
+
+                
