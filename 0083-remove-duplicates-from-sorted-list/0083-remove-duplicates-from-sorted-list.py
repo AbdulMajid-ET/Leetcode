@@ -1,5 +1,5 @@
 class Solution(object):
-    def deleteDuplicates(self, head):
+    def deleteDuplicates( self, head ):
         current = head
 
         # Make sure both current and the next node exist before comparing
@@ -12,5 +12,3 @@ class Solution(object):
                 current = current.next
 
         return head
-
-        
