@@ -1,5 +1,5 @@
-class Solution(object):
-    def romanToInt(self, s):
+class Solution( object ):
+    def romanToInt( self, s ):
 
         roman = {
             "I": 1,
@@ -13,7 +13,7 @@ class Solution(object):
 
         total = 0
 
-        for i in range(len(s)):
+        for i in range( len( s ) ):
 
             if i + 1 < len(s) and roman[s[i]] < roman[s[i + 1]]: 
                 total = total - roman[s[i]]
