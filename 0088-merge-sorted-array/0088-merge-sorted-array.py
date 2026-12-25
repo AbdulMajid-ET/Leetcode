@@ -17,3 +17,5 @@ class Solution:
             k -= 1
         
         return nums1
+
+        
