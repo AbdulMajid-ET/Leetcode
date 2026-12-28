@@ -5,6 +5,5 @@ class Solution(object):
     actual_sum = sum( nums )
     return expected_sum - actual_sum
 
-    
-
 # I came here to submit my code which will affect my git hub contribution hahaa
+
