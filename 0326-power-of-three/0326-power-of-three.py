@@ -1,5 +1,5 @@
-class Solution(object):
-  def isPowerOfThree(self, n):
+class Solution( object ):
+  def isPowerOfThree( self, n ):
     # Powers of three are always positive (1, 3, 9, 27, ...)
     if n <= 0:
       return False
@@ -10,3 +10,4 @@ class Solution(object):
 
     # If we end up with 1, every factor was a 3
     return n == 1
+    
