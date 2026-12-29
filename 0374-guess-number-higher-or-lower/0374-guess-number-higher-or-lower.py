@@ -1,15 +1,15 @@
 
-class Solution(object):
-    def guessNumber(self, n):
+class Solution( object ):
+    def guessNumber( self, n ):
         
         left = 1
         right = n
 
         while left <= right:
             
-            mid = (left + right) // 2
+            mid = ( left + right ) // 2
 
-            result = guess(mid)
+            result = guess( mid )
 
             if result == 0:
                 return mid
@@ -27,3 +27,4 @@ guess(num) == -1	Your guess is too high.
 guess(num) == 1	Your guess is too low.
 guess(num) == 0	Your guess is correct.
 '''
+
