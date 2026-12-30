@@ -1,6 +1,6 @@
 
-class Solution(object):
-    def fib(self, n):
+class Solution( object ):
+    def fib( self, n ):
 
         # Handle the first two Fibonacci numbers
         if n == 0: 
@@ -12,7 +12,7 @@ class Solution(object):
         a = 0
         b = 1
 
-        for i in range(2, n + 1):
+        for i in range( 2, n + 1 ):
 
             c = a + b
 
