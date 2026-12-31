@@ -1,6 +1,6 @@
-class Solution(object):
-  def numJewelsInStones(self, jewels, stones):
-    jewel_set = set(jewels)
+class Solution( object ):
+  def numJewelsInStones( self, jewels, stones ):
+    jewel_set = set( jewels )
     count = 0
 
     for stone in stones:
