@@ -1,5 +1,5 @@
-class Solution(object):
-    def judgeCircle(self, moves):
+class Solution( object ):
+    def judgeCircle( self, moves ):
 
         horizontal = 0
         vertical = 0
@@ -16,5 +16,3 @@ class Solution(object):
                 vertical -= 1
 
         return horizontal == 0 and vertical == 0
-
-        
