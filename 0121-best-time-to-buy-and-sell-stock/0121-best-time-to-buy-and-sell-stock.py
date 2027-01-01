@@ -14,3 +14,5 @@ class Solution( object ):
                 min_price = p
 
         return max_profit
+
+        
