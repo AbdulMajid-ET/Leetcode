@@ -1,5 +1,5 @@
-class Solution(object):
-    def reverseList(self, head):
+class Solution( object ):
+    def reverseList( self, head) :
 
         previous = None
         current = head
