@@ -23,3 +23,4 @@ class Solution( object ):
                 map_ts[ char_t ] = char_s
 
         return True
+
