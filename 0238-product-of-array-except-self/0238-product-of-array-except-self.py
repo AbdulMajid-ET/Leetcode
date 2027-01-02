@@ -24,3 +24,4 @@ class Solution( object ):
 '''
     Prefix means the product (multiplication) of all the elements present to the left of the current element, while Suffix means the product of all the elements present to the right of the current element. In LeetCode #238, we calculate the prefix and suffix products for each element and multiply them together to get the final answer, excluding the current element itself. For example, in [1, 2, 3, 4], when the current element is 3, its prefix is 1 × 2 = 2 and its suffix is 4. Therefore, the answer is 2 × 4 = 8. 💡
 '''
+
